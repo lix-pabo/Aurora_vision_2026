@@ -1,0 +1,54 @@
+make: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[1]: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+[  1%] Building CXX object tasks/auto_buff/CMakeFiles/auto_buff.dir/buff_type.cpp.o
+make[2]: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+[  3%] Building CXX object tasks/auto_aim/planner/tinympc/CMakeFiles/tinympcstatic.dir/admm.cpp.o
+[  5%] Building CXX object tools/CMakeFiles/tools.dir/exiter.cpp.o
+[  7%] Building CXX object tasks/omniperception/CMakeFiles/omniperception.dir/decider.cpp.o
+[  8%] Building CXX object tools/CMakeFiles/tools.dir/extended_kalman_filter.cpp.o
+[ 10%] Building CXX object tasks/auto_aim/planner/tinympc/CMakeFiles/tinympcstatic.dir/tiny_api.cpp.o
+[ 12%] Building CXX object tasks/auto_buff/CMakeFiles/auto_buff.dir/buff_detector.cpp.o
+[ 14%] Building CXX object tasks/omniperception/CMakeFiles/omniperception.dir/perceptron.cpp.o
+[ 16%] Building CXX object tools/CMakeFiles/tools.dir/ransac_sine_fitter.cpp.o
+[ 17%] Building CXX object tasks/auto_aim/planner/tinympc/CMakeFiles/tinympcstatic.dir/codegen.cpp.o
+[ 19%] Building CXX object tasks/auto_aim/planner/tinympc/CMakeFiles/tinympcstatic.dir/rho_benchmark.cpp.o
+[ 21%] Linking CXX static library libtinympcstatic.a
+make[2]: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+[ 21%] Built target tinympcstatic
+make[2]: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make[2]: 进入目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+[ 23%] Building CXX object io/serial/CMakeFiles/serial.dir/src/serial.cc.o
+make[2]: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+[ 23%] Built target omniperception
+[ 25%] Building CXX object tasks/auto_buff/CMakeFiles/auto_buff.dir/buff_solver.cpp.o
+[ 26%] Building CXX object io/serial/CMakeFiles/serial.dir/src/impl/unix.cc.o
+[ 28%] Building CXX object tasks/auto_buff/CMakeFiles/auto_buff.dir/buff_aimer.cpp.o
+[ 30%] Building CXX object io/serial/CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o
+[ 32%] Building CXX object tools/CMakeFiles/tools.dir/img_tools.cpp.o
+[ 33%] Linking CXX static library libserial.a
+make[2]: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+[ 33%] Built target serial
+[ 35%] Building CXX object tools/CMakeFiles/tools.dir/math_tools.cpp.o
+[ 37%] Building CXX object tools/CMakeFiles/tools.dir/plotter.cpp.o
+[ 39%] Building CXX object tools/CMakeFiles/tools.dir/trajectory.cpp.o
+[ 41%] Building CXX object tools/CMakeFiles/tools.dir/recorder.cpp.o
+[ 42%] Building CXX object tools/CMakeFiles/tools.dir/logger.cpp.o
+make[2]: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+[ 44%] Building CXX object tools/CMakeFiles/tools.dir/pid.cpp.o
+[ 46%] Building CXX object tools/CMakeFiles/tools.dir/crc.cpp.o
+make[2]: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+[ 46%] Built target tools
+make[1]: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
+make: 离开目录“/home/zhiyongxin/Downloads/little-trouble-change-master/build”
